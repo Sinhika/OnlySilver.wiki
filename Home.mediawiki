@@ -1,6 +1,8 @@
 ==Only Silver - a lost ore from SimpleOres==
 
-[[https://raw.githubusercontent.com/Sinhika/OnlySilver/1.15/images/OnlySilver_logo.png|frame|right|Only Silver Logo]] A satellite mod which ports from SimpleOres the old silver, which position is now replaced by tin in the original mod, to the ongoing environment. New features such as the Silver Golem and customisable ore generation are also included. --Zot201
+<blockquote>A satellite mod which ports from SimpleOres the old silver, which position is now replaced by tin in the original mod, to the ongoing environment. New features such as the Silver Golem and customisable ore generation are also included. --Zot201</blockquote>
+
+[[https://raw.githubusercontent.com/Sinhika/OnlySilver/1.15/images/OnlySilver_logo.png]] 
 
 
 
