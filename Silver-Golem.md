@@ -13,10 +13,10 @@ Then, build a prototype golem:
 
      @
      S
-     S
 
 where @ = carved pumpkin or jack o'lantern, and S = silver block.  Build the prototype golem like so:  
 ![building a golem](https://raw.githubusercontent.com/Sinhika/OnlySilver/1.15/images/silver_golem_build.png)  
+Note: image is outdated, silver golem only costs 1 silver block now.
 
 And right-click on it with the silver wand to bring it to life!  
 ![Click on the golem build](https://raw.githubusercontent.com/Sinhika/OnlySilver/1.15/images/silver_golem_wand_click.png)
