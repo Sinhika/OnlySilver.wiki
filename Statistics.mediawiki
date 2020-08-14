@@ -1,0 +1,31 @@
+==Ores==
+
+{|
+!Ore !! Mining Level !! Hardness !! Resistance !! Light !! Veins per chunk !! Max Vein Size !! Min - Max Spawn Height !! Drops
+|-
+| Silver Ore || 1 || 3.0 || 10.0 || No || 8 || 5 || 0-42 || itself
+|}  
+Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=diamond pick 4+=modded picks.  
+
+==Blocks==
+{|
+!Block !! Mining Level !! Hardness !! Resistance !! Light !! Drops
+|-
+| Silver Block || 0 || 7.0 || 12.0 || No || itself
+|}
+
+==Tools==
+{|
+! Material !! Harvest Level !! Uses !! Efficiency !! Attk Dmg !! Enchantability !! Repair Material
+|-
+| Silver || 2 || 226 || 8.0 || 2.0 || 30 || silver ingot
+|}
+
+==Armor==
+{|
+! !! !! !! !! colspan="4" | Defense
+|-
+! Material !! Durability !! Enchantability !! Toughness !! Feet !! Chest !! Legs !! Head
+|-
+| Silver || 15 || 20 || 0.0 || 3 || 5 || 4 || 3
+|}
