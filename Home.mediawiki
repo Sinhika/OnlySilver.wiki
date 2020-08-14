@@ -27,6 +27,7 @@ The early versions of Only Silver were closed source. Zot201 finally released hi
 
 ==Credits==
 
-* Original mod by AleXndrTheGr8st, who gave approval to this mod by Zot201.
+* Original SimpleOres mod by AleXndrTheGr8st, who gave approval to this mod by Zot201.
+* Zot201 spun off silver ore into the Only Silver mod and further developed it up through Minecraft 1.10.2.
 * Re-written for 1.15.2 by Sinhika.
 
