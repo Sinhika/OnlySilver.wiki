@@ -10,13 +10,20 @@ and the silver golem, a smaller, faster, weaker variation on the iron golem.
 
 ==About Only Silver==
 
-Back in the day, the original Simple Ores from Minecraft 1.5.2 or earlier had silver ore instead of tin ore.  The original author, AleXndrtheGr8st/Skrallexy, removed silver ore and replaced it with tin ore in Minecraft 1.6.4.  It turns out that there was still some demand for a silver ore, so Zot201 created Only Silver as an add-on for SimpleOres that put back silver ore and silver tools, and added some enchantments for silver items and, eventually, a silver golem. Zot201 maintained the original OnlySilver through Minecraft 1.7.10, 1.8, 1.9.4, and 1.10.2. Alas, Zot201 is no longer maintaining their old mods. Fortunately, they licensed it with a FOSS (free and open source) license, that allows others to port and modify the original mod. 
+Back in the day, the original Simple Ores from Minecraft 1.5.2 or earlier had silver ore instead of tin ore.  The original author, AleXndrtheGr8st/Skrallexy, removed silver ore and replaced it with tin ore in Minecraft 1.6.2.  It turns out that there was still some demand for a silver ore, so Zot201 created Only Silver as an add-on for SimpleOres that put back silver ore and silver tools, and added some enchantments for silver items and, eventually, a silver golem. Zot201 maintained the original OnlySilver through Minecraft 1.6.X, 1.7.10, 1.8, 1.9.4, and 1.10.2. Alas, Zot201 is no longer maintaining their old mods. Fortunately, they licensed it with a FOSS (free and open source) license, that allows others to port and modify the original mod. 
 
 Not only is silver a metal in demand for many tech mods, OnlySilver (or other source of silver) is also a required dependency for one of akkamaddi's mods that I will be porting, "Silver & Black".  Therefore, welcome back "Zot's Only Silver", providing silver ore and tools and other silver things for Simple Ores mods. It is a standalone mod, not dependent on any other mod. (Though JEI, as always, is recommended).  
 
 ==Downloads==
 
+* Released versions for Minecraft/Forge 1.15.2 can be downloaded from [https://www.curseforge.com/minecraft/mc-mods/zots-only-silver Zot's Only Silver CurseForge project page].
+* Released versions for Minecraft/Forge 1.7.2 to 1.10.2 can be downloaded from [https://www.curseforge.com/minecraft/mc-mods/onlysilver the original Only Silver CurseForge project page].
+* The last version for Minecraft/Forge 1.6.4 can be downloaded from [http://www.mediafire.com/download/ooq3zcv870r9yrw/OnlySilver-1.6.8-1.6.4.zip MediaFire].
+* The last version for Minecraft/Forge 1.6.2 can be downloaded from [http://www.mediafire.com/download/uxybitto4xbm7yx/OnlySilver-1.2.3-1.6.2.zip MediaFire].
+
 ==Source Code==
+
+The early versions of Only Silver were closed source. Zot201 finally released his [https://github.com/Zot201/OnlySilver 1.10.2 source code on GitHub] under the Apache License v.2.0. Sinhika forked this code and re-wrote it for 1.15.2 and adjacent versions of Minecraft/Forge, releasing [https://github.com/Sinhika/OnlySilver the source code on GitHub] under the LGPL v.3.0 license.
 
 ==Credits==
 
