@@ -1,11 +1,10 @@
-**None of these are Implemented**   
-They may or may not ever be implemented as written; this is just where I'm gathering Zot201's scattered notes on the enchantments. Blockquotes are from Zot201's posts. The enchantments were added as of the 1.7.2 version.
-
 # Silver Aura Enchantment, aka Everlasting Enchantment (1.15.2; Partially Implemented)
 
 * Triples lifespan of dropped items.
 * Dropped equipment with this enchantment is immune to fire and lava damage.
 * Can only be applied to silver equipment or books.
+
+The rest may or may not ever be implemented as written; this is just where I'm gathering Zot201's scattered notes on the enchantments. Blockquotes are from Zot201's posts. The enchantments were added as of the 1.7.2 version.
 
 # Everlasting Enchantment (1.7.2 and earlier)
 > Everlasting enchantment now brings invulnerability to block drops and mob drops.  
