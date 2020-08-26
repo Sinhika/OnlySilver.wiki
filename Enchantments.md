@@ -1,10 +1,13 @@
 **None of these are Implemented**   
 They may or may not ever be implemented as written; this is just where I'm gathering Zot201's scattered notes on the enchantments. Blockquotes are from Zot201's posts. The enchantments were added as of the 1.7.2 version.
 
-# Silver Aura (Not Yet Implemented)
->  Added a new enchantment Silver Aura as a substitute for the old Everlasting.
+# Silver Aura Enchantment, aka Everlasting Enchantment (Partially Implemented)
 
-# Everlasting (Not Implemented)
+* Triples lifespan of dropped items.
+* Dropped equipment with this enchantment is immune to fire and lava damage.
+* Can only be applied to silver equipment or books.
+
+# (1.7.2) Everlasting Enchantment (Not Implemented)
 > Everlasting enchantment now brings invulnerability to block drops and mob drops.  
 
 >Max Level: 1  
@@ -18,7 +21,6 @@ Acquisitions: Enchant silver items with an enchant table. Or, enchant any item w
 >>Also, "The lifespan is also extended as thrice to usual" means the dropped shovel will sit on the ground (and not disappear) for 15 minutes, not 5 minutes?
 
 >Yes. But I didn't hard code it to 15 mins, so, if there is a mod adding an item and setting it to have 6 mins lifespan, the actual lifespan with this effect applied would be 18 mins.
-
 
 > Everlasting prevents loss of gear to lava, cactus or explosions, etc. I have drastically rewritten them for the next release though.
 
