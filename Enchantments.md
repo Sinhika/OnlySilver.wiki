@@ -7,7 +7,7 @@ They may or may not ever be implemented as written; this is just where I'm gathe
 * Dropped equipment with this enchantment is immune to fire and lava damage.
 * Can only be applied to silver equipment or books.
 
-# (1.7.2) Everlasting Enchantment (Not Implemented)
+# Everlasting Enchantment ((1.7.2 and earlier)
 > Everlasting enchantment now brings invulnerability to block drops and mob drops.  
 
 >Max Level: 1  
@@ -24,7 +24,7 @@ Acquisitions: Enchant silver items with an enchant table. Or, enchant any item w
 
 > Everlasting prevents loss of gear to lava, cactus or explosions, etc. I have drastically rewritten them for the next release though.
 
-# Incantation (Not Yet Implemented)
+# Incantation (1.7.2 and earlier)
 > Max Level: 2  
 Effect: If you kill a mob with this enchantment on melee, the drops would be enchanted. Certain amount of durability would be consumed in this process. And with level 2, you get better enchantment with greater cost. An unbreaking enchantment would be sufficient to reduce the durability cost.  
 Acquisitions: Enchant either silver sword, axe, pickaxe or shovel with an enchant table. 
