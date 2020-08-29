@@ -23,15 +23,17 @@ Acquisitions: Enchant silver items with an enchant table. Or, enchant any item w
 
 > Everlasting prevents loss of gear to lava, cactus or explosions, etc. I have drastically rewritten them for the next release though.
 
-# Incantation (1.7.2 and earlier)
+# Incantation (1.7.2 and earlier/ 1.15.2)
 > Max Level: 2  
-Effect: If you kill a mob with this enchantment on melee, the drops would be enchanted. Certain amount of durability would be consumed in this process. And with level 2, you get better enchantment with greater cost. An unbreaking enchantment would be sufficient to reduce the durability cost.  
-Acquisitions: Enchant either silver sword, axe, pickaxe or shovel with an enchant table. 
+Effect: If **you** kill a mob with this enchantment on melee, the drops would be enchanted. (I.e. it only applies to mobs killed by the player, not those killed by falls or lava blades or whatever.) Certain amount of durability would be consumed in this process. And with level 2, you get better enchantment with greater cost. An Unbreaking enchantment would be sufficient to reduce the durability cost. A Mending enchantment is highly recommended if you're using an enchanted silver weapon for harvesting a mob farm. 
+
+Acquisitions: Enchant either silver sword, bow, axe, pickaxe or shovel with an enchant table. 
 
 >>To clarify: Your sword looses more durability when you kill a zombie, but the shovel the zombie drops is more likely to be enchanted?  
 
 > Extra durability is lost only when an enchantment happens. If the shovel dropped from the zombie is already enchanted before it dropped, your sword will consume only a little durability as it usually does. Actually, you can also try throwing an equip to a zombie and kill it to take back an enchanted one.
 
-
 > Incantation gives free enchantments to the drops from any mobs that you killed. I have drastically rewritten them for the next release though.
+
+I have no idea about Zot's intended rewrite, the Incantation enchantment behaves as described above.
 
