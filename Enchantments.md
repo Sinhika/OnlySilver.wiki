@@ -24,7 +24,7 @@ Acquisitions: Enchant silver items with an enchant table. Or, enchant any item w
 > Everlasting prevents loss of gear to lava, cactus or explosions, etc. I have drastically rewritten them for the next release though.
 
 ## Incantation (1.7.2 and earlier/ 1.15.2)
-> Max Level: 2  
+Max Level: 2  
 Effect: If **you** kill a mob with this enchantment on melee, the drops would be enchanted. (I.e. it only applies to mobs killed by the player, not those killed by falls or lava blades or whatever.) Certain amount of durability would be consumed in this process. And with level 2, you get better enchantment with greater cost. An Unbreaking enchantment would be sufficient to reduce the durability cost. A Mending enchantment is highly recommended if you're using an enchanted silver weapon for harvesting a mob farm. 
 
 Acquisitions: Enchant either silver sword, bow, axe, pickaxe or shovel with an enchant table. 
