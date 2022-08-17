@@ -16,7 +16,7 @@ Not only is silver a metal in demand for many tech mods, OnlySilver (or other so
 
 ==Downloads==
 
-* Released versions for Minecraft/Forge 1.15.2 can be downloaded from [https://www.curseforge.com/minecraft/mc-mods/zots-only-silver Zot's Only Silver CurseForge project page].
+* Released versions for Minecraft/Forge 1.15.2 and later can be downloaded from [https://www.curseforge.com/minecraft/mc-mods/zots-only-silver Zot's Only Silver CurseForge project page].
 * Released versions for Minecraft/Forge 1.7.2 to 1.10.2 can be downloaded from [https://www.curseforge.com/minecraft/mc-mods/onlysilver the original Only Silver CurseForge project page].
 * The last version for Minecraft/Forge 1.6.4 can be downloaded from [http://www.mediafire.com/download/ooq3zcv870r9yrw/OnlySilver-1.6.8-1.6.4.zip MediaFire].
 * The last version for Minecraft/Forge 1.6.2 can be downloaded from [http://www.mediafire.com/download/uxybitto4xbm7yx/OnlySilver-1.2.3-1.6.2.zip MediaFire].
